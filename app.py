@@ -8,6 +8,10 @@ from werkzeug.utils import secure_filename
 from dotenv import load_dotenv
 from pymongo import MongoClient
 
+load_dotenv()
+
+MONGO_URI = os.getenv("MONGO_URI")
+
 # configuring flask
 
 app = Flask(__name__)
